@@ -1,6 +1,6 @@
 # 🎬 AI-Powered Movie Recommendation System
 
-![Movie Recommendation System Banner](https://via.placeholder.com/1200x400.png?text=Movie+Recommendation+System)
+![Movie Recommendation System Banner](./assets/banner.png)
 
 A complete, full-stack, production-ready Movie Recommendation platform built with React, FastAPI, PostgreSQL, and Machine Learning. Designed to solve the "what to watch" problem using Content-Based Filtering and the TMDB API.
 
