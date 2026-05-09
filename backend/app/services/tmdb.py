@@ -25,3 +25,9 @@ async def search_movies(query: str, page: int = 1):
 
 async def get_movie_details(movie_id: int):
     return await fetch_from_tmdb(f"/movie/{movie_id}")
+
+async def get_movie_recommendations(movie_id: int):
+    return await fetch_from_tmdb(f"/movie/{movie_id}/recommendations")
+
+async def get_similar_movies(movie_id: int):
+    return await fetch_from_tmdb(f"/movie/{movie_id}/similar")
